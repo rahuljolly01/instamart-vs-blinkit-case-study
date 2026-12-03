@@ -111,9 +111,12 @@ the delivery promise.
 ## Contents
 
 ```
-/deck            12-slide case study (PDF)
-/prd             one-page PRD for the recommended feature
-/analysis        metric tree, derivations, source references
+Instamart vs Blinkit - Closing a 14.5-Point Margin Gap.pdf
+    the case study deck: restatement, decomposition, diagnosis,
+    recommendation, experiment design and sources
+
+PRD_Complete_Your_Basket.docx
+    one-page PRD for the recommended cart-stage feature
 ```
 
 ## Limitations
